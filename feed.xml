@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Pruebas Deep Security</title>
+    <link>https://contoso.com</link>
+    <description>Feed RSS de pruebas</description>
+
+    <item>
+      <title>Deep Security Manager 20.0.1203 disponible</title>
+      <link>https://contoso.com/dsm-20.0.1203</link>
+      <description>Nueva versión LTS disponible.</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <guid>DSM-20.0.1203</guid>
+    </item>
+
+  </channel>
+</rss>
