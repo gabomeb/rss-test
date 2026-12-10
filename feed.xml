@@ -6,6 +6,14 @@
     <description>Feed RSS de pruebas</description>
 
     <item>
+      <title>Deep Security Manager 20.0.1205 disponible</title>
+      <link>https://contoso.com/dsm-20.0.1205</link>
+      <description>Actualización acumulativa con mejoras de estabilidad y soporte para nuevas plataformas.</description>
+      <pubDate>Thu, 10 Dec 2026 22:45:00 GMT</pubDate>
+      <guid>DSM-20.0.1205</guid>
+    </item>
+    
+    <item>
       <title>Deep Security Agent 20.0.1204 disponible</title>
       <link>https://contoso.com/dsa-20.0.1204</link>
       <description>Actualización de agente.</description>
