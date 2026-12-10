@@ -12,6 +12,13 @@
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
       <guid>DSM-20.0.1203</guid>
     </item>
-
+    
+    <item>
+      <title>Deep Security Agent 20.0.1204 disponible</title>
+      <link>https://contoso.com/dsa-20.0.1204</link>
+      <description>Actualización de agente.</description>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 GMT</pubDate>
+      <guid>DSA-20.0.1204</guid>
+    </item>
   </channel>
 </rss>
